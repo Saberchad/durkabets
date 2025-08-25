@@ -1,0 +1,30 @@
+{
+"files.eol": "\n",
+"files.trimTrailingWhitespace": true,
+"files.insertFinalNewline": true,
+"editor.formatOnSave": true,
+"editor.tabSize": 2,
+"editor.detectIndentation": false,
+"editor.codeActionsOnSave": {
+  "source.fixAll": "explicit",
+  "source.fixAll.eslint": "explicit"
+},
+"editor.quickSuggestions": {
+"strings": true
+},
+"editor.suggestSelection": "first",
+"editor.inlineSuggest.enabled": true,
+"typescript.tsserver.log": "off",
+"typescript.tsdk": "node_modules/typescript/lib",
+"eslint.useFlatConfig": true,
+"eslint.validate": ["javascript", "javascriptreact", "typescript", "typescriptreact"],
+"prettier.useTabs": false,
+"prettier.singleQuote": true,
+"prettier.semi": true,
+"prettier.printWidth": 100,
+"prettier.trailingComma": "all",
+"cSpell.language": "en,ru",
+"cSpell.enabled": true,
+"tailwindCSS.emmetCompletions": true,
+"css.lint.unknownAtRules": "ignore"
+}

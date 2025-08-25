@@ -1,0 +1,24 @@
+{
+"React FC": {
+"prefix": "rfc",
+"body": [
+"import React from 'react';",
+"",
+"type Props = { };",
+"",
+"const ${1:Component}: React.FC<Props> = () => {",
+" return (",
+" <div className=\"\">$0</div>",
+" );",
+"};",
+"",
+"export default ${1:Component};"
+],
+"description": "React functional component"
+},
+"Hook useState": {
+"prefix": "us",
+"body": ["const [${1:state}, set${2:State}] = React.useState(${3:null});"],
+"description": "useState snippet"
+}
+}

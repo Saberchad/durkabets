@@ -1,0 +1,6 @@
+[
+{ "key": "ctrl+shift+l", "command": "editor.action.formatDocument" },
+{ "key": "ctrl+alt+f", "command": "eslint.executeAutofix" },
+{ "key": "ctrl+shift+t", "command": "workbench.action.terminal.new" },
+{ "key": "ctrl+alt+r", "command": "workbench.action.tasks.runTask" }
+]
